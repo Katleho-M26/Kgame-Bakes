@@ -1,0 +1,1341 @@
+/* K. Makhubo 
+    Filename: style.css */
+
+#contact-form input:focus, #contact-form textarea:focus {
+    outline: 2px solid #D9B77A;
+}
+
+/* ================================================================
+   GENERAL STYLES
+   These styles apply across the whole website.
+   ================================================================ */
+
+body {
+    background-color: #F8F1E5;
+    color: #2F283A;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+#container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #F8F1E5;
+}
+
+main {
+    padding: 2rem 2.5rem;
+}
+
+section {
+    margin: 0 0 2rem 0;
+    padding: 1.5rem;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #683A4A;
+}
+
+h1 {
+    margin: 0;
+}
+
+h2 {
+    margin: 0 0 0.75em 0;
+}
+
+h3 {
+    margin: 0 0 0.5em 0;
+}
+
+p {
+    max-width: 65ch;
+    margin: 0 0 1em 0;
+}
+
+a {
+    color: #683A4A;
+}
+
+ a:hover {
+     color: #B66A7A;
+ }
+
+a:focus-visible {
+     outline: 2px solid #D9B77A;
+     outline-offset: 2px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ================================================================
+   SELECTORS - HEADER AND NAVIGATION
+   The same header appears on all five content pages.
+   ================================================================ */
+
+header {
+    background-color: #fffaf5;
+    padding: 1.25rem 2rem;
+    border-bottom: 1px solid #E7D5F5;
+    overflow: auto;
+}
+
+header h1 {
+    color: #B66A7A;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.6rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+header h2 {
+    color: #683A4A;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.1rem;
+    font-weight: normal;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+header nav {
+        margin-top: 1rem;
+        text-align: right;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin-left: 0 0.25rem 0.4rem 0;
+}
+
+.navbar .navbar-nav .nav-link {
+    display: inline-block;
+    width: fit-content;
+    padding: 0.45rem 0.5rem;
+    color: #683A4A;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+}
+
+.navbar .navbar-nav .nav-link:hover {
+    background-color: #E7D5F5;
+    color: #B66A7A;
+    border-bottom-color: transparent;
+    border-radius: 0;
+}
+
+.navbar .navbar-nav .nav-link.active {
+    color: #683A4A;
+    border-bottom: 2px solid #B66A7A;
+    font-weight: bold;
+}
+
+
+/* ================================================================
+   CLASSES - BUTTONS AND LINKS
+   Used mainly on Home, Our Cakes and Book-Inspired Collection.
+   ================================================================ */
+
+.button-link {
+    display: inline-block;
+    background-color: #B66A7A;
+    color: #FFFFFF;
+    padding: 0.65rem 1.1rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+}
+
+.button-link:hover {
+        background-color: #683A4A;
+        color: #FFFFFF;
+}
+
+/* ================================================================
+   DIVISIONS / CLASSES - HOME PAGE
+   Home page: hero, cake image holder and three feature blocks.
+   ================================================================ */
+
+.home-page main {
+    background-color: #FFF5F0;
+    padding: 1rem 0;
+}
+
+.home-page main > section:not(.hero):not(.home-features) {
+     padding: 1rem 2rem;
+     margin: 0;
+}
+
+.home-page main > section:not(.hero):not(.home-features) h2 {
+    margin-bottom: 0.5rem;
+}
+
+.home-page main > section:not(.hero):not(.home-features) p {
+    margin-bottom: 0.5rem;
+}
+.home-page main > p {
+    padding-left: 2rem;
+    margin-top: 0;
+}
+
+.hero {
+    position: relative;
+    background: linear-gradient( 110deg, #FFF0F2 0%, #FCE7EF 45%, #F9DFF0 100% );
+    margin: 2.25rem 3rem 5rem;
+    padding: 2.5rem;
+    min-height: 650px;
+    overflow: auto;
+}
+
+.hero-decoration {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+}
+
+.hero-text {
+    font-size: 1.1rem;
+    width: 48%;
+    float: left;
+    padding: 1rem 2rem 1rem 0;
+    box-sizing: border-box;
+}
+
+.hero-text h2 {
+    font-size: 3.1rem;
+    line-height: 1.15;
+}
+
+.hero-text p {
+        color: #765568;
+}
+
+.hero-image {
+    width: 40%;
+    float: right;
+    margin-right: 8%;
+    border: none;
+    border-radius: 35px;
+    overflow: hidden;
+
+}
+
+.hero-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border: none;
+}
+
+.photo-holder {
+    background-color: #E7D5F5;
+    border: none;
+    min-height: 15rem;
+    text-align: center;
+    overflow: hidden;
+}
+
+.photo-holder img {
+        width: 100%;
+        height: auto;
+        display: block;
+}
+
+.home-features {
+    overflow: auto;
+    background-color: #FFF5F0;
+    border-top: 1px solid #B66A7A;
+    border-bottom: 1px solid #B66A7A;
+    padding: 2rem 0;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.feature {
+    text-align: left;
+    padding: 1rem;
+    margin: 0;
+    width: auto;
+}
+
+.feature h3 {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.feature.heart h3, .feature.book h3, .feature.cake h3 {
+        color: #B66A7A;
+        background-color: #FFF5F0;
+        text-align: left;
+        box-sizing: border-box;
+        padding: 0.35rem 0.5rem 0.35rem 3rem;
+        background-repeat: no-repeat;
+        background-position: 0.5rem center;
+        background-size: 2rem 2rem;
+}
+
+.feature p {
+        color: #56354F;
+        white-space: normal;
+        overflow-wrap: break-word;
+        text-align: left;
+        line-height: 1.6;
+        width: 100%;
+        max-width: none;
+        padding: 0 2.5rem;
+        margin: 0 auto;
+        box-sizing: border-box;
+}
+
+.feature.last-feature {
+      margin-right: 0;
+}
+
+.feature.heart h3 {
+     background-image: url("../images/heart-icon.png");
+}
+
+.feature.book h3 {
+    background-image: url("../images/book-icon.png");
+}
+
+.feature.cake h3 {
+    background-image: url("../images/cake-icon.png");
+}
+
+.home-features {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.home-features > .feature {
+    flex: 0 0 33.333333%;
+    max-width: 33.333333%;
+    width: 33.333333%;
+    box-sizing: border-box;
+}
+    /* ================================================================
+   DIVISIONS / CLASSES - OUR CAKES PAGE
+   Cake introduction and cake design gallery.
+   ================================================================ */
+
+    .cake-page main {
+        background-color: #F8F1E5;
+    }
+
+    .cake-page header {
+        background-color: #fffaf5;
+    }
+
+    .cake-intro {
+        background: linear-gradient( 110deg, #FFF0F2 0%, #FCE7EF 45%, #F9DFF0 100% );
+        padding: 2.5rem;
+        min-height: 65px;
+        overflow: auto;
+        text-align: center;
+    }
+
+    .gallery h2 {
+        text-align: center;
+    }
+
+    .cake-intro p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .design-button {
+        clear: both;
+        width: 100%;
+        max-width: none;
+        text-align: center;
+        margin: 1.5em 0 0 0;
+    }
+
+    .gallery .button-design {
+        display: inline-block;
+        background-color: #B66A7A;
+        color: #FFFFFF;
+        padding: 0.65rem 1.1rem;
+        border-radius: 0.5rem;
+        text-decoration: none;
+        margin-top: 1.5rem;
+    }
+
+    .gallery .card {
+        height: 100%;
+        background-color: #FFF9F5;
+        border: 1px solid #E7D5F5;
+        border-radius: 0.6rem;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+
+    .gallery .card-img-top {
+        width: 100%;
+        height: 250px;
+        object-fit: contain;
+        display: block;
+    }
+
+    .gallery .card-body {
+        padding: 0.8rem;
+        text-align: center;
+    }
+
+    .gallery .card-title {
+        color: #683A4A;
+        margin-bottom: 0;
+        font-family: Georgia, "Times New Roman", serif;
+    }
+    .gallery .button-design:hover {
+        background-color: #683A4A;
+        color: #FFFFFF;
+    }
+
+/* PRODUCT SECTIONS */
+    .product-card {
+        height: 100%;
+        background-color: #FFF5F0;
+        border: 1px solid #E7D5F5;
+        border-radius: 0.6rem;
+    }
+
+    .product-card .card-body {
+        padding: 1.5rem;
+    }
+
+    .product-card h2 {
+        color: #B66A7A;
+        text-align: center;
+        margin-bottom: 1.2rem;
+    }
+
+    .product-card h3 {
+        color: #683A4A;
+        font-size: 1.2rem;
+        margin-top: 1rem;
+    }
+
+    .product-card ol, .product-card ul {
+        color: #56354F;
+        padding-left: 1.5rem;
+    }
+
+    .product-card p {
+        color: #56354F;
+    }
+
+   #brownie-prices th, #brownie-prices td {
+        width: 50%;
+   }
+    /* ================================================================
+   CLASSES - PRICE LIST
+   Our Cakes page: compact price-list section using the site palette.
+   ================================================================ */
+
+    .price-section {
+        padding: 1.8em;
+        background-color: #fffaf5;
+        border: 0.1em solid #e7d5f5;
+    }
+
+    .price-links {
+        margin-bottom: 1.5em;
+        padding: 0;
+        text-align: center;
+    }
+
+        .price-links a {
+            display: inline-block;
+            margin: 0.3em;
+            padding: 0.55em 0.9em;
+            border: 0.1em solid #b66a7a;
+            border-radius: 0.5em;
+            background-color: #fce7ef;
+            text-decoration: none;
+        }
+    /* PRICE CATEGORY SELECTOR */
+    #price-tabs {
+        margin-bottom: 1.5em;
+    }
+
+        #price-tabs label {
+            display: inline-block;
+            padding: 0.7em 1.3em;
+            margin: 0 0.4em 0.7em 0;
+            background-color: #FCE7EF;
+            color: #683A4A;
+            border: 1px solid #B66A7A;
+            border-radius: 2em;
+            cursor: pointer;
+            font-family: Georgia, "Times New Roman", serif;
+        }
+
+            #price-tabs label:hover {
+                background-color: #E7D5F5;
+            }
+    /* Selected category */
+    .price-table {
+        width: 90%;
+        margin: 1em auto;
+        border-collapse: collapse;
+        background-color: #ffffff;
+    }
+
+        .price-table caption {
+            padding: 0.6em;
+            background-color: #683A4A;
+            color: #F8F1E5;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.2rem;
+            text-align: center;
+            border: 1px solid #b66a7a;
+            caption-side: top;
+        }
+
+        .price-table th, .price-table td {
+            padding: 0.7em;
+            border: 0.1em solid #d8b7c2;
+            text-align: left;
+        }
+
+        .price-table th {
+            background-color: #fce7ef;
+            color: #683a4a;
+        }
+
+
+    .price-note {
+        width: 90%;
+        margin: 1em auto 0 auto;
+        font-size: 0.9em;
+        font-style: italic;
+        text-align: left;
+        color: #683A4A;
+    }
+    /* PRICE CATEGORY SELECTOR */
+    .price-options {
+        margin-bottom: 1.5em;
+        text-align: center;
+    }
+        /* Hide the actual radio circles */
+        .price-options input[type="radio"] {
+            display: none;
+        }
+        /* Style the category labels like buttons */
+        .price-options label {
+            display: inline-block;
+            padding: 0.7em 1.3em;
+            margin: 0 0.4em 0.7em 0;
+            background-color: #FCE7EF;
+            color: #683A4A;
+            border: 1px solid #B66A7A;
+            border-radius: 2em;
+            cursor: pointer;
+            font-family: Georgia, "Times New Roman", serif;
+        }
+            /* Hover effect */
+            .price-options label:hover {
+                background-color: #E7D5F5;
+            }
+        /* Change the appearance of the selected button */
+        .price-options input[type="radio"]:checked + label {
+            background-color: #683A4A;
+            color: #F8F1E5;
+            border-color: #683A4A;
+        }
+    /* Hide all tables initially */
+    .price-tables .price-table {
+        display: none;
+    }
+    /* Display the selected table */
+.price-section:has(#cakes:checked) #cake-prices, .price-section:has(#biscuits:checked) #biscuit-prices,
+.price-section:has(#scones:checked) #scone-prices, .price-section:has(#brownies:checked) #brownie-prices {
+    display: table;
+}
+
+    /* ================================================================
+   CAKE DESIGNS PAGE
+   Soft pink bakery gallery
+   ================================================================ */
+
+    body.cake-designs-page {
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-size: cover;
+        color: #2F283A;
+    }
+
+    .cake-designs-page #container {
+        background: linear-gradient( 110deg, #FFF0F2 0%, #FCE7EF 45%, #F9DFF0 100% );
+    }
+    /* HEADER */
+    .cake-designs-page header {
+        background-color: #FFF9F7;
+        border-bottom: 2px solid #E7D5F5;
+    }
+
+        .cake-designs-page header h1 {
+            display: block;
+            text-align: left;
+            color: #B66A7A;
+            margin: 0;
+        }
+
+        .cake-designs-page header h2 {
+            display: block;
+            text-align: left;
+            color: #683A4A;
+            margin: 3px 0 0;
+        }
+
+    .cake-designs-page .navbar .navbar-nav .nav-link  {
+        color: #683A4A;
+    }
+
+    .cake-designs-page .navbar .navbar-nav .nav-link:hover {
+        background-color: #FCE7EF;
+        color: #B66A7A;
+    }
+
+    .cake-designs-page .navbar .navbar-nav .nav-link.active {
+        color: #B66A7A;
+        border-bottom-color: #B66A7A;
+    }
+    /* MAIN */
+    .cake-designs-page main {
+        background-color: transparent;
+    }
+    /* INTRODUCTION */
+    .cake-designs-page .design-intro {
+        max-width: 700px;
+        margin: 0 auto 2rem auto;
+        text-align: center;
+        color: #683A4A;
+    }
+
+    .cake-designs-page h2 {
+        text-align: center;
+    }
+    /* GALLERY SECTIONS */
+    .cake-designs-page .design-gallery {
+        max-width: 1100px;
+        margin: 0 auto 2rem auto;
+        padding: 1.8rem;
+        background-color: rgba(255, 250, 245, 0.96);
+        border: 1px solid #D8B7C2;
+        border-radius: 1rem;
+        box-shadow: 0 5px 15px rgba(104, 58, 74, 0.08);
+    }
+        /* SECTION HEADINGS */
+        .cake-designs-page section h3 {
+            text-align: center;
+            color: #683A4A;
+            margin-bottom: 0.5rem;
+            border-bottom: 1px solid #B66A7A;
+        }
+
+            .cake-designs-page section h3::after {
+                display: block;
+                width: 70px;
+                height: 2px;
+                margin: 0.6rem auto 0 auto;
+                background-color: #B66A7A;
+            }
+    /* SECTION DESCRIPTION */
+    .cake-designs-page .section-intro {
+        max-width: 650px;
+        margin: 0 auto 1.5rem auto;
+        text-align: center;
+        color: #6B5360;
+    }
+    /* IMAGE HOLDERS */
+    /* BOOTSTRAP DESIGN CARDS */
+.cake-designs-page .design-card {
+    height: 100%;
+    background-color: transparent;
+    border-radius: 0.6rem;
+    overflow: hidden;
+    box-shadow: none;
+}
+
+.cake-designs-page .design-card .card-img-top {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+    .cake-designs-page .design-card,
+    .cake-designs-page .design-card .card-img-top {
+        border: none !important;
+        box-shadow: none !important;
+        outline: none;
+    }
+
+.cake-designs-page .design-card {
+    background-color: transparent;
+}
+
+    /* FOOTER */
+    .cake-designs-page footer {
+        margin-top: 1rem;
+    }
+    /* ================================================================
+   DIVISIONS / CLASSES - BOOK-INSPIRED COLLECTION
+   Dark literary theme based on the reference design.
+   ================================================================ */
+
+    body.book-page {
+        background-color: #2F283A;
+        background-image: url("../images/books-background.jpg");
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        color: #F8F1E5;
+    }
+
+    .book-page #container {
+        background-color: transparent;
+    }
+
+    .book-page header {
+        background-color: transparent;
+        border-bottom-color: #D9B77A;
+    }
+
+
+    .book-page header h1, .book-page header h2, .book-page header p, .book-page .navbar .navbar-nav .nav-link {
+         color: #F8F1E5;
+    }
+
+     .book-page .navbar .navbar-nav .nav-link:hover {
+          background-color: #683A4A;
+     } 
+
+    .book-page .navbar .navbar-nav .nav-link.active {
+         color: #D9B77A;
+         border-bottom-color: #D9B77A;
+    }
+
+    .book-page main {
+        background-color: transparent;
+    }
+
+    .book-page h1, .book-page h2, .book-page h3 {
+        color: #E7D5F5;
+    }
+
+    .book-page section {
+        background-color: rgba(104, 58, 74, 0.55);
+        border: 1px solid #D9B77A;
+        border-radius: 0.75rem;
+    }
+
+    .book-page .button-link {
+        background-color: #D9B77A;
+        color: #2F283A;
+    }
+
+
+/* BOOK-INSPIRED COLLECTION TOGGLE BUTTON */
+
+.book-page .navbar-toggler {
+    border: 1px solid #D9B77A;
+    border-radius: 4px;
+    padding: 0.4rem 0.65rem;
+}
+
+/* GOLD TOGGLE ICON */
+.book-page .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23D9B77A' stroke-width='2' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* HOVER */
+.book-page .navbar-toggler:hover {
+    background-color: #683A4A;
+}
+
+/* FOCUS */
+.book-page .navbar-toggler:focus-visible {
+    outline: 2px solid #D9B77A;
+    outline-offset: 3px;
+    box-shadow: none;
+}
+
+
+    /* ================================================================
+   DIVISIONS / CLASSES - ABOUT PAGE
+   Light cream page with soft sage and pink accents.
+   ================================================================ */
+
+    .about-page header {
+        background-color: #FFF9F7;
+    }
+
+    .about-page main {
+        background-color: #F8F1E5;
+    }
+
+   .about-pahe header a:hover {
+        color: #B66A7A;
+   }
+
+    .about-layout {
+        overflow: auto;
+        background-color: #F8F1E5;
+        padding: 2.5rem 3rem;
+    }
+
+    .about-image {
+        width: 43%;
+        float: left;
+        margin-right: 3%;
+    }
+
+    .about-image img {
+        width: 100%;
+        height: auto;
+         display: block;
+            border-radius: 0.5rem;
+    }
+
+    .about-text {
+        width: 54%;
+        float: right;
+    }
+
+        .about-text h2 {
+            font-size: 1.7rem;
+            color: #683A4A;
+            margin-top: 0;
+        }
+
+        .about-text p {
+            color: #5B4B50;
+            line-height: 1.6;
+        }
+
+        .about-text .about-tagline {
+            color: #B66A7A;
+            font-style: italic;
+        }
+
+    .about-details {
+        overflow: auto;
+        clear: both;
+        background-color: #FFF8F2;
+        border-top: 1px solid #E7D5F5;
+        padding: 2rem 3rem;
+    }
+
+    .about-column {
+        width: 46%;
+        padding: 0 2%;
+        float: left;
+        text-align: center;
+    }
+
+        .about-column h3 {
+            font-size: 1.5rem;
+            color: #683A4A;
+        }
+
+        .about-column p {
+            color: #5B4B50;
+            line-height: 1.6;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+    .back-to-top {
+        clear: both;
+        padding: 1rem 2rem;
+        text-align: left;
+    }
+    /* ================================================================
+   DIVISIONS / CLASSES - CONTACT PAGE
+   Pale pink/lavender contact layout.
+   ================================================================ */
+
+    body.contact-page {
+        color: #2F283A;
+    }
+
+    .contact-page #container {
+        max-width: 1200px;
+        background-color: #FFF7F2;
+    }
+
+    .contact-page #container header {
+        background-color: #FFF9F7;
+    }
+
+    .contact-hero {
+        margin: 0;
+        padding: 2.5rem 2rem 3.2rem 2rem;
+        text-align: center;
+        background: linear-gradient(110deg, #FFF0F2 0%, #FCE7EF 52%, #F8E5F7 100%);
+    }
+
+    .contact-page main {
+        padding: 0;
+        background-color: #FFF7F2;
+    }
+
+    .contact-hero .title {
+        font-size: 2.8rem;
+        font-weight: normal;
+        margin: 0;
+        color: #4E2D40;
+    }
+
+    .contact-hero p {
+        max-width: 42rem;
+        margin: 0 auto;
+        color: #765568;
+    }
+
+    .contact-content {
+        overflow: auto;
+        padding: 3rem 2rem 1rem 2rem;
+        background-color: #FFF7F2;
+    }
+
+    .contact-info h2, .contact-form-area h2, .contact-note h2 {
+        font-size: 1.65rem;
+        font-weight: normal;
+        color: #4E2D40;
+    }
+
+    .contact-info p {
+        max-width: none;
+        margin: 0 0 1rem 0;
+        color: #4D3543;
+    }
+
+    .contact-info a {
+        text-decoration: none;
+    }
+
+    .contact-note {
+        margin-top: 1.5rem;
+        padding: 1.4rem 1.5rem;
+        background-color: #FCE7EF;
+        border: none;
+        border-radius: 1rem;
+    }
+
+        .contact-note h2 {
+            margin-bottom: 0.8rem;
+        }
+
+        .contact-note ul {
+            margin: 0;
+            padding-left: 1.4rem;
+            color: #765568;
+        }
+
+        .contact-note li {
+            margin-bottom: 0.6rem;
+        }
+
+    .contact-form-area {
+        width: 58%;
+        margin: 0;
+        padding: 2rem 2.2rem;
+        box-sizing: border-box;
+        background-color: #fffcfa;
+        border: 1px solid #F2D4DC;
+        border-radius: 1.2rem;
+    }
+
+        .contact-form-area h2 {
+            margin-bottom: 1rem;
+        }
+
+    #contact-form .form-field {
+        margin-bottom: 1rem;
+    }
+
+    #contact-form label {
+        display: block;
+        width: auto;
+        float: none;
+        margin: 0 0 0.35rem 0;
+        color: #4E2D40;
+        font-weight: normal;
+    }
+
+    #contact-form input, #contact-form textarea {
+        width: 80%;
+        box-sizing: border-box;
+        padding: 0.45rem;
+        border: 1px solid #D8B7C2;
+        border-radius: 0.35rem;
+        background-color: #ffffff;
+        color: #2F283A;
+        font: inherit;
+        margin-bottom: 0.5rem;
+        display: inline-block;
+    }
+
+
+        #contact-form input[type="submit"] {
+            width: auto;
+            background-color: #B66A7A;
+            color: #FFFFFF;
+            border: none;
+            padding: 0.7rem 1.4rem;
+            cursor: pointer;
+            display: block;
+        }
+
+            #contact-form input[type="submit"]:hover {
+                background-color: #683A4A;
+            }
+
+    .contact-back-top {
+        clear: both;
+        padding: 0 2rem 1rem 2rem;
+        text-align: left;
+    }
+
+    /* CONTACT ICONS */
+   .contact-info i {
+       color: #B66A7A;
+       margin-right: 5px;
+       font-size: 1rem;
+   }
+
+    /* ================================================================
+       DIVISIONS / CLASSES - SUCCESS PAGE
+       Success page uses the same bakery colours but is kept simple.
+   ================================================================ */
+
+    .success-page main {
+        background-color: #FCE7EF;
+        min-height: 25rem;
+    }
+
+    .success-message {
+        background-color: #fffaf5;
+        border: 2px solid #B66A7A;
+        border-radius: 0.75rem;
+        text-align: center;
+        padding: 4rem 2rem;
+        margin-top: 3rem;
+    }
+
+        .success-message p {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+/* ================================================================
+   SELECTORS - FOOTER
+   Same footer across all pages.
+   ================================================================ */
+
+
+footer {
+    clear: both;
+    background-color: #683A4A;
+    color: #F8F1E5;
+    text-align: center;
+    padding: 1.2rem 2rem;
+}
+
+footer p {
+    max-width: none;
+    margin: 0.2rem auto;
+    font-size: 0.8rem;
+}
+
+footer a {
+     color: #F8F1E5;
+}
+    /* ================================================================
+   PRINT
+   Print rules are kept at the end of the stylesheet.
+   ================================================================ */
+
+@media (max-width: 991.98px) {
+    .home-features > .feature {
+        flex: 0 0 100%;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .navbar .navbar-nav .nav-item:first-child {
+        margin-top: 0.75rem;
+    }
+}
+
+/* MOBILE HOME PAGE */
+@media (max-width: 767.98px) {
+
+    .home-page main {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .hero {
+        position: relative;
+        width: 100%;
+        margin: 1rem 0;
+        padding: 2rem 1rem;
+        min-height: auto;
+        box-sizing: border-box;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    .hero-decoration {
+        top: 0.5rem;
+        right: 0.75rem;
+    }
+
+    .hero-text {
+        width: 100%;
+        float: none;
+        padding: 1rem 0;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    .hero-text h2 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .hero-text p {
+        font-size: 1rem;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 400px;
+        float: none;
+        margin: 0 auto;
+        border-radius: 35px;
+        overflow: hidden;
+    }
+
+     .hero-image img {
+         display: block;
+         width: 100%;
+         height: auto;
+         border-radius: 35px;
+      }
+
+    /* About page mobile layout */
+        .about-layout {
+            display: flex;
+            flex-direction: column;
+            padding: 1.5rem 1rem;
+        }
+
+        .about-text {
+            display: contents;
+        }
+
+         .about-text h2 {
+            order: 1;
+            margin-top: 0;
+            margin-bottom: 1rem;
+         }
+
+        .about-image {
+            order: 2;
+            width: 100%;
+            float: none;
+            margin: 0 0 1.5rem;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .about-text p {
+            order: 3;
+            width: 100%;
+        }
+
+        /* About details */
+        .about-details {
+            width: 100vw;
+            margin-left: calc(50% - 50vw);
+            box-sizing: border-box;
+            background-color: #FFF8F2;
+            padding: 1.5rem 2rem;
+        }
+
+        .about-column {
+            width: 100%;
+            float: none;
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0 0 1.5rem;
+            background-color: #FFF8F2;
+            text-align: left;
+        }
+
+        .about-column h3 {
+            font-size: 1.5rem;
+            color: #683A4A;
+         }
+
+        .about-column p {
+             font-size: 1rem;
+             color: #5B4B50;
+             line-height: 1.6;
+        }
+
+        .about-column:last-child {
+             margin-bottom: 0;
+        }
+
+        /* Back to top */
+        .back-to-top {
+            padding: 1rem 2rem;
+            text-align: left;
+        }
+
+    @media (max-width: 767.98px) {
+        .cake-designs-page .design-card .card-img-top {
+            height: 250px;
+            object-fit: contain;
+            background-color: transparent;
+            border: none;
+        }
+    }
+
+     
+/* MOBILE CONTACT FORM */
+
+    .contact-content {
+        width: 100%;
+    }
+
+    .contact-form-area {
+        width: 100%;
+        max-width: none;
+        flex: 1 1 100%;
+        grid-column: 1 / -1;
+        box-sizing: border-box;
+    }
+
+    #contact-form {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #contact-form > div {
+        width: 100%;
+    }
+
+    #contact-form input:not([type="submit"]),
+    #contact-form textarea {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+   
+/* ================================================================
+   PRINT
+   Print rules are kept at the end of the stylesheet.
+   ================================================================ */
+@media print {
+    body {
+        background-color: white;
+        color: black;
+        font-family: "Times New Roman", Times, serif;
+        font-size: 12pt;
+        line-height: 1.4;
+    }
+
+    #container {
+        width: 100%;
+        max-width: none;
+        background-color: white;
+    }
+
+    main {
+        padding: 0;
+    }
+
+    header {
+        background-color: white;
+        border-bottom: 1pt solid black;
+    }
+
+    h1, h2, h3 {
+        font-family: "Times New Roman", Times, serif;
+        color: black;
+    }
+
+    p {
+        font-size: 11pt;
+    }
+
+    a {
+        color: black;
+        text-decoration: underline;
+    }
+
+    table {
+        font-size: 10pt;
+        border: 1pt solid black;
+    }
+
+    th, td {
+        border: 1pt solid black;
+    }
+
+    tr {
+        break-inside: avoid;
+    }
+
+    .cake-designs-page section {
+        break-inside: avoid;
+    }
+
+    .contact-form-area {
+        break-inside: avoid;
+    }
+
+    #contact-form input, #contact-form textarea {
+        border: 1pt solid black;
+        background-color: white;
+        color: black;
+    }
+
+        #contact-form input[type="submit"] {
+            display: none;
+        }
+
+    footer {
+        background-color: white;
+        color: black;
+        border-top: 1pt solid black;
+    }
+}
