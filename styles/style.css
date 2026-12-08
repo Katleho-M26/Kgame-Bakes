@@ -1017,7 +1017,20 @@ nav li {
        margin-right: 5px;
        font-size: 1rem;
    }
+   
+   .contact-info p:has(.secondnumber) {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        column-gap: 5px;
+   }
 
+    .contact-info p:has(.secondnumber) strong {
+        grid-row: 1 / 3;
+    }
+
+    .contact-info .secondnumber {
+         grid-column: 2;
+}
     /* ================================================================
        DIVISIONS / CLASSES - SUCCESS PAGE
        Success page uses the same bakery colours but is kept simple.
