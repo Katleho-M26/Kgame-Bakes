@@ -1155,6 +1155,26 @@ footer a {
          border-radius: 35px;
       }
 
+
+    /* MOBILE PRICE LIST */
+    .price-section {
+        width: 100vw;
+        max-width: 100vw;
+        margin-left: calc(50% - 50vw);
+        margin-right: calc(50% - 50vw);
+        padding: 1.5rem 1rem;
+        box-sizing: border-box;
+    }
+
+    .price-table {
+        width: 100%;
+        margin: 1rem auto;
+    }
+
+    .price-note {
+        width: 100%;
+    }
+
     /* About page mobile layout */
         .about-layout {
             display: flex;
